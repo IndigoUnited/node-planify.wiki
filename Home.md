@@ -1,1 +1,3 @@
-Welcome to the node-planify wiki!
+# planify
+
+[Full API documentation](./wiki/API-documentation)
