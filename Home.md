@@ -1,3 +1,3 @@
 # planify
 
-[Full API documentation](./wiki/API-documentation)
+[Full API documentation](./API-documentation)
